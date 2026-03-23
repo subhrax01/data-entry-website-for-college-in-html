@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Data Entry Form - Asutosh College</title>
+
+<style>
+
+/* General Page Styling */
+body {
+font-family: 'Times New Roman', Times, serif;
+background-color: #e0f7fa;
+color: #333;
+margin: 0;
+padding: 40px 20px;
+display: flex;
+justify-content: center;
+}
+
+/* Form Container Styling */
+.form-container {
+background-color: #ffffff;
+padding: 40px;
+border-radius: 8px;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+max-width: 600px;
+width: 100%;
+}
+
+/* Header Styling */
+.form-header {
+text-align: center;
+margin-bottom: 30px;
+border-bottom: 2px solid #00acc1;
+padding-bottom: 15px;
+}
+
+.form-header h1 {
+margin: 0;
+font-family: 'Algerian', serif;
+font-size: 32px;
+color: #222;
+}
+
+.form-header p {
+margin: 5px 0 0;
+color: #007c91;
+font-size: 18px;
+font-weight: bold;
+}
+
+/* Input and Label Styling */
+.form-group {
+margin-bottom: 20px;
+}
+
+label {
+display: block;
+font-weight: bold;
+margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="tel"],
+input[type="email"],
+select,
+textarea {
+width: 100%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 4px;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+textarea {
+resize: vertical;
+}
+
+/* Radio and Checkbox Styling */
+.inline-group {
+margin-bottom: 15px;
+}
+
+.inline-group label {
+display: inline;
+font-weight: normal;
+margin-right: 15px;
+}
+
+/* Submit Button Styling */
+input[type="submit"] {
+background-color: #00acc1;
+color: white;
+padding: 12px 20px;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+font-size: 18px;
+font-weight: bold;
+width: 100%;
+margin-top: 10px;
+transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+background-color: #007c91;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="form-container">
+
+<div class="form-header">
+<h1>ASUTOSH COLLEGE</h1>
+<p>Affiliated to the University of Calcutta</p>
+<p>Data Entry Form Fillup</p>
+</div>
+
+<form action="#" method="POST">
+
+<div class="form-group">
+<label for="fname">First Name:</label>
+<input type="text" id="fname" name="fname" placeholder="Enter first name" required>
+</div>
+
+<div class="form-group">
+<label for="lname">Last Name:</label>
+<input type="text" id="lname" name="lname" placeholder="Enter last name" required>
+</div>
+
+<div class="form-group">
+<label for="mother_name">Mother's Name:</label>
+<input type="text" id="mother_name" name="mother_name" required>
+</div>
+
+<div class="form-group">
+<label for="father_name">Father's Name:</label>
+<input type="text" id="father_name" name="father_name" required>
+</div>
+
+<div class="form-group">
+<label for="dob">Date of Birth:</label>
+<input type="date" id="dob" name="dob" required>
+</div>
+
+<div class="form-group">
+<label for="ph_no">Phone no:</label>
+<input type="tel" id="ph_no" name="ph_no" placeholder="e.g., 9876543210" required>
+</div>
+
+<div class="form-group">
+<label for="email_id">Email ID:</label>
+<input type="email" id="email_id" name="email_id" placeholder="example@email.com" required>
+</div>
+
+<div class="form-group">
+<label for="address">Address:</label>
+<textarea id="address" name="address" rows="4" placeholder="Enter full address" required></textarea>
+</div>
+
+<div class="form-group">
+<label>Gender:</label>
+<div class="inline-group">
+<input type="radio" id="male" name="gender" value="male">
+<label for="male">Male</label>
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Female</label>
+<input type="radio" id="other" name="gender" value="other">
+<label for="other">Other</label>
+</div>
+</div>
+
+<div class="form-group">
+<label>Nationality:</label>
+<div class="inline-group">
+<input type="radio" id="indian" name="nationality" value="indian">
+<label for="indian">Indian</label>
+<input type="radio" id="foreigner" name="nationality" value="foreigner">
+<label for="foreigner">Foreigner</label>
+</div>
+</div>
+
+<label>Blood Group: </label>
+<select id="blood_group" name="blood_group">
+<option value="none">--Select--</option>
+<option value="A">A</option>
+<option value="B">B</option>
+<option value="AB">AB</option>
+<option value="O">O</option>
+</select>
+<br><br>
+
+<div class="form-group">
+<label>Educational Qualification:</label>
+<div class="inline-group">
+<input type="checkbox" id="tenth" name="education" value="Secondary">
+<label for="tenth">Passed 10th standard</label><br>
+<input type="checkbox" id="twelfth" name="education" value="Higher-Secondary">
+<label for="twelfth">Passed 12th standard (Higher-Secondary)</label><br>
+<input type="checkbox" id="graduation" name="education" value="Graduation">
+<label for="graduation">Passed Graduation</label><br><br>
+
+<label for="college_type">College Type: </label><br>
+<input type="radio" id="govt" name="college_type" value="Government">
+<label for="govt">Government</label><br>
+<input type="radio" id="private" name="college_type" value="Private">
+<label for="private">Private</label><br>
+<input type="radio" id="autonomous" name="college_type" value="Autonomous">
+<label for="autonomous">Autonomous</label><br><br>
+
+<label>Course: </label>
+<select id="course" name="course">
+<option value="none">--Select Course--</option>
+<option value="BA">B.A. (Bachelor of Arts)</option>
+<option value="BSc">B.Sc. (Bachelor of Science)</option>
+<option value="BCom">B.Com. (Bachelor of Commerce)</option>
+<option value="BTech">B.Tech (Engineering)</option>
+</select>
+<br><br>
+
+<label>Department: </label>
+<input type="text" id="department" name="department" placeholder="e.g., Physics, History, CS">
+<br><br>
+
+<label>Semester: </label>
+<select id="Semester" name="Semester">
+<option value="none">--Select--</option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+<option value="6">6</option>
+</select>
+<br><br>
+
+</div>
+</div>
+
+<div class="form-group">
+<label for="college_select">Select College:</label>
+<select id="college_select" name="college">
+<option value="">-- Select College --</option>
+<option value="Women's Christian College">Women's Christian College</option>
+<option value="Scottish Church College">Scottish Church College</option>
+<option value="Scottish Church Collegiate School">Scottish Church Collegiate School</option>
+<option value="Asutosh College">Asutosh College</option>
+<option value="Muralidhar Girl's College">Muralidhar Girl's College</option>
+<option value="Presidency College">Presidency College</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="city">Choose a city (Hold Ctrl/Cmd to select multiple): </label>
+<select id="city" name="city" multiple>
+<option value="Kolkata">Kolkata</option>
+<option value="Mumbai">Mumbai</option>
+<option value="Delhi">Delhi</option>
+<option value="Chennai">Chennai</option>
+<option value="Bangalore">Bangalore</option>
+<option value="Hyderabad">Hyderabad</option>
+<option value="Srinagar">Srinagar</option>
+</select>
+</div>
+
+<input type="submit" value="Submit Application">
+
+</form>
+
+</div>
+
+</body>
+</html>
